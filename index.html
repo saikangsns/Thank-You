@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thank You for Visiting Saikang Medical</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f9fb;
+      color: #222;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+      background: #ffffff;
+    }
+
+    .logo {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .logo img {
+      max-width: 220px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 15px;
+      color: #666;
+      margin-bottom: 36px;
+    }
+
+    .section {
+      margin-bottom: 32px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .highlight {
+      border-left: 4px solid #29b6b6;
+      padding-left: 14px;
+      margin-bottom: 16px;
+    }
+
+    .highlight strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 12px 22px;
+      margin: 6px;
+      text-decoration: none;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background: #29b6b6;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      border: 1px solid #29b6b6;
+      color: #29b6b6;
+    }
+
+    .footer {
+      margin-top: 48px;
+      text-align: center;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="logo">
+      <img src="logo.png" alt="Saikang Medical">
+    </div>
+
+    <h1>Thank You for Visiting Saikang Medical</h1>
+    <div class="subtitle">
+      <span id="clientName">Dear Valued Partner</span><br>
+      Visit Date: <span id="visitDate"></span>
+    </div>
+
+    <div class="section">
+      Thank you very much for taking the time to visit Saikang Medical.
+      It was a great pleasure to welcome you and introduce our facilities, products, and team.
+    </div>
+
+    <div class="section">
+      We truly appreciated the open and constructive discussions during your visit.
+      Your insights and feedback are highly valuable to us and help strengthen our long-term cooperation.
+    </div>
+
+    <div class="section">
+      <div class="highlight">
+        <strong>Manufacturing & Production</strong>
+        Stable capacity with advanced facilities to support global projects.
+      </div>
+      <div class="highlight">
+        <strong>Quality Assurance</strong>
+        ISO & CE certified processes with strict quality control.
+      </div>
+      <div class="highlight">
+        <strong>Global Experience</strong>
+        Trusted by partners across Europe, the Americas, Africa, and Asia.
+      </div>
+    </div>
+
+    <div class="section">
+      We look forward to continuing our communication and exploring further opportunities to work together.
+    </div>
+
+    <div class="cta">
+      <a href="#" class="btn-primary">Download Product Catalog</a>
+      <a href="#" class="btn-secondary">Contact Our Team</a>
+    </div>
+
+    <div class="footer">
+      © Saikang Medical. All rights reserved.
+    </div>
+
+  </div>
+
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const client = params.get("client");
+    const date = params.get("date");
+
+    if (client) {
+      document.getElementById("clientName").innerText = "Dear " + client;
+    }
+
+    if (date) {
+      document.getElementById("visitDate").innerText = date;
+    } else {
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById("visitDate").innerText = today;
+    }
+  </script>
+
+</body>
+</html>
